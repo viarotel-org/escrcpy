@@ -1,5 +1,11 @@
 > [!IMPORTANT]
-> **我目前正在寻找新的工作机会。** 如果您有合适的机会，欢迎通过 [viarotel@foxmail.com](mailto:viarotel@foxmail.com) 与我联系。
+> **加入 Escrcpy 官方交流群**
+>
+> 在小红书搜索 **viarotel**，进入主页并加入 **Escrcpy 唯一官方交流群**。
+>
+> 获取最新动态、参与新功能内测，与开发者交流并反馈建议。
+>
+> 与社区共同推动 Escrcpy 持续进步。
 
 <div style="display:flex;">
   <img src="https://cdn.jsdelivr.net/gh/viarotel/resources@latest/logos/escrcpy.png" alt="viarotel-escrcpy" width="108px">

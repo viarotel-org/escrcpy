@@ -1,5 +1,11 @@
 > [!IMPORTANT]
-> **I am currently seeking new career opportunities.** If you have a suitable opportunity, please contact me at [viarotel@foxmail.com](mailto:viarotel@foxmail.com).
+> **Join the official Escrcpy community group**
+>
+> Search for **viarotel** on Xiaohongshu (China), visit the profile, and join the **only official Escrcpy community group**.
+>
+> Get the latest updates, participate in beta testing of new features, and share feedback and suggestions with the developer.
+>
+> Help the community make Escrcpy better together.
 
 <div style="display:flex;">
   <img src="https://cdn.jsdelivr.net/gh/viarotel/resources@latest/logos/escrcpy.png" alt="viarotel-escrcpy" width="108px">

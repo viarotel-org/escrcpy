@@ -1,8 +1,9 @@
 > [!IMPORTANT]
 > **加入 Escrcpy 官方交流群**
+
 > 在小红书搜索 **viarotel**(维娅与罗泰)，进入主页并加入 **Escrcpy 唯一官方交流群**。
-> 获取最新动态、参与新功能内测，与开发者交流并反馈建议。
-> 与社区共同推动 Escrcpy 持续进步。
+
+> 获取最新动态、参与功能内测、交流使用经验并反馈建议，与开发者共同推动 Escrcpy 持续进步。
 
 <div style="display:flex;">
   <img src="https://cdn.jsdelivr.net/gh/viarotel/resources@latest/logos/escrcpy.png" alt="viarotel-escrcpy" width="108px">

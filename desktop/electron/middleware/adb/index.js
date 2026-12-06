@@ -134,26 +134,71 @@ async function version() {
 }
 
 async function watch(callback) {
-  const tracker = await client.trackDevices()
-  tracker.on('add', async (ret) => {
-    callback('add', ret)
-  })
+  let tracker = null
+  let reconnectTimer = null
+  let stopped = false
+  let hasConnected = false
 
-  tracker.on('remove', (device) => {
-    callback('remove', device)
-  })
+  const scheduleReconnect = () => {
+    if (stopped || reconnectTimer) return
 
-  tracker.on('end', (ret) => {
-    callback('end', ret)
-  })
+    const endedTracker = tracker
+    tracker = null
+    endedTracker?.end()
 
-  tracker.on('error', (err) => {
+    reconnectTimer = setTimeout(() => {
+      reconnectTimer = null
+      connect().catch((err) => {
+        callback('error', err)
+        scheduleReconnect()
+      })
+    }, 1000)
+  }
+
+  async function connect() {
+    if (stopped) return
+
+    const nextTracker = await client.trackDevices()
+    if (stopped) {
+      nextTracker.end()
+      return
+    }
+
+    tracker = nextTracker
+
+    tracker.on('add', async (ret) => {
+      callback('add', ret)
+    })
+
+    tracker.on('remove', (device) => {
+      callback('remove', device)
+    })
+
+    tracker.on('end', (ret) => {
+      callback('end', ret)
+      scheduleReconnect()
+    })
+
+    tracker.on('error', (err) => {
+      callback('error', err)
+      scheduleReconnect()
+    })
+
+    if (hasConnected) callback('reconnect')
+    hasConnected = true
+  }
+
+  await connect().catch((err) => {
     callback('error', err)
+    scheduleReconnect()
   })
 
-  const close = () => tracker.end()
-
-  return close
+  return () => {
+    stopped = true
+    if (reconnectTimer) clearTimeout(reconnectTimer)
+    tracker?.end()
+    tracker = null
+  }
 }
 
 async function readdir(id, currentPath) {

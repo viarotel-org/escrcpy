@@ -1,10 +1,7 @@
 > [!IMPORTANT]
 > **Join the official Escrcpy community group**
->
 > Search for **viarotel** (维娅与罗泰) on Xiaohongshu (China), visit the profile, and join the **only official Escrcpy community group**.
->
 > Get the latest updates, participate in beta testing of new features, and share feedback and suggestions with the developer.
->
 > Help the community make Escrcpy better together.
 
 <div style="display:flex;">

@@ -28,7 +28,7 @@ jobs:
 
       - name: Install and Build
         run: |
-          pnpm install
+          pnpm install --frozen-lockfile
           pnpm docs:build
 
       - name: Deploy 🚀

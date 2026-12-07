@@ -98,6 +98,14 @@ const vitePressConfig = {
         },
         link: 'https://juejin.cn/user/1275089219751944',
       },
+      {
+        icon: {
+          svg: useImgTag(
+            'https://picasso-static.xiaohongshu.com/fe-platform/f43dc4a8baf03678996c62d8db6ebc01a82256ff.png',
+          ),
+        },
+        link: 'https://www.xiaohongshu.com/user/profile/62994ea20000000019021d53',
+      },
     ],
     footer: {
       message: `

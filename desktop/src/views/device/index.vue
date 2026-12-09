@@ -257,6 +257,11 @@ function onSelectionChange(rows) {
 }
 
 async function onAdbWatch(type, ret) {
+  if (type === 'reconnect') {
+    await getDeviceData()
+    return
+  }
+
   if (ret && ret.id) {
     await sleep(1000)
     getDeviceData()

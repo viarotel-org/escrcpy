@@ -7,7 +7,9 @@ const envPrefix = 'EXECUTE_ARG_'
  * Parse command-line arguments into an object
  */
 export function parseExecuteArguments(commandLine = []) {
-  return minimist(commandLine)
+  // Keep numeric-looking option values (e.g. --user-id=12) as strings so
+  // downstream consumers that check typeof value === "string" do not drop them.
+  return minimist(commandLine, { string: ["user-id", "device-id", "package-name", "app-name", "activity"] })
 }
 
 /**
